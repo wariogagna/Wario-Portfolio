@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wario's personal portfolio website">
+    <title>  Wario | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header AND NAVIGATION-->
+     <header>
+        <nav class="navbar">
+            <h2 class="logo">WARIO.</h2>
+            <U1 class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="services">Services</a></li>
+                <li><a href="contact">Contact</a></li>
+            </U1>
+        </nav>
+     </header>
+
+     <!-- HOME SECTION -->
+      <section id="home" class="hero">
+        <p>WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm Wario Gagna</h1>
+        <h2>Aspiring Web Developer and Freelancer</h2>
+        <p>I create simple, responsive and user-friendly website using HTML, CSS and JavaScript. I am continuosly improving my skills and building practical projects.</p>
+        <div class="hero-buttons">
+            <a href="#projects">View My Work</a>
+            <a href="#contact">Hire Me</a>
+        </div>
+      </section>
+      <!--ABOUT ME SECTION -->
+      <section id="about" class="section">
+        <h2>About Me</h2>
+        <div
+           <div class="about-container">
+                 <img scr="images/profile.jpg" alt="My profile photo"> 
+           </div>
+           <div class="about-container">
+              <h3>Hello, I'm Wariio Gagna!</h3>
+        
+              <p>
+                 I am an Information Systems student at Nusa Putra University, I ndonesia, with a strong interest in technology and software development.
+              </p>
+               <p>
+                  I have experience working with Python, HTML, CSS and JavaScript. I am also developing my knowledge of AWS cloud technologies and we development.
+               </p>
+               <p>
+                    I enjoy learning new technologies, solving problems, and building practical digital solutions. My goal is to become a skilled software developer and professional freelancer.
+               </p>
+            </div>    <a href="#contact" class="btn">Contact Me</a>
+        </div>
+      </section>
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="section">
+        <h2>My Skills</h2>
+        <p>Technologies and tools I am learning and using.</p>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Experience with programming fundamentals, problem-solving, and building basics applications.</p>
+            </div>
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <P>Basic knowledge of creating structured web pages using HTML elements and semantic tags.</P>
+            </div>
+            <div class="skilled-card">
+                <h3>CSS</h3>
+                <P>Ability to style web pages, create layouts, and make websites responsive for different screen sizes.</P>
+            </div>
+            <div class="skilled-card">
+                <h3>JavaScript</h3>
+                <P>Basic knowledge of adding interactivity and dynamic functionality to websites.</P>
+            </div
+        </div>
+      </section>
+      <!-- PROJECTS SECTION -->
+       <section id="projects" class="section">
+        <h2 class="section-title">My projects</h2>
+        <p class="section-description"> Here are some practical practical project demonstrating my learning and development skills.</p>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all"> All </button>
+            <button class="filter-btn" data-filter="html"></button>
+            <button class="filter-btn" data-filter="css"></button>
+            <button class="filter-btn" data-filter="JavaScript"></button>
+        </div>
+        <div class="projects-container">
+            <div class="project-card" data-category="html">
+                <img scr="images/portfolio.jpg" alt="Portfoilio project">
+                <div class="project-info">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>
+                        A personal website introducing my background, skills, projects and contact information.
+                    </p>
+                    <span>HTML</span>
+                </div>
+            </div>
+            <div class="project-card" data-category="css">
+                <img scr="images/landing-page.jpg" alt="Landing page project">
+                <div class="project-info"></div>  
+                    <h3>Business Landing Page</h3>
+                    <p>
+                    A modern and responsive landing page designed to present a product or service.
+                   </p>
+                    <span>HTML + CSS</span>
+                </div>
+           </div>
+
+           <div class="project-card" data-category="JavaScript">
+                    <img scr="images/web-app.jpg" alt="Web application project">
+                <div class="project-info">
+                    <h3>Interactive Web Application</h3>
+                    <p> 
+                    A simple interactive application demonstrating JavaScript functionality and user interaction.
+                    </p>
+                    <span>HTML + CSS + JavaScript</span>
+               </div>
+            </div>
+        </div>
+        
+       </section>
+    <!-- Services Section -->
+    <section id="services" class="section light-section">
+        <h2 class="sectio-title">My Freelance Services</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <h3>Website Development</h3>
+                <p>
+                    Building simple and responsive websites for individuals and small business.
+                </p>
+            </div>
+            <div class="service-crad">
+                <h3>Landing Page Design</h3>
+                <p>
+                    Creating clean web pages to introduce business, services or products.
+                </p>
+            </div>
+            <div class="service-card">
+                <h3>Website Updates</h3>
+                <p>
+                    Helping improve existing website layouts, content and basic functionality.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Section -->
+     <section id="faq" class="section">
+        <h2 class="section-title">
+            Frequently Asked Questions
+        </h2>
+        <div class="faq-item">
+            <button class="faq-question">
+                What technologies do you use?
+            </button>
+            <div class="faq-answer">
+                <p>
+                    I currently work with HTML, CSS and JavaScript, and I aslo study Python.
+                </p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">
+                Do you accept freelance projects?
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Yes. I am open to suitable freelance projects and collaborations.
+                </p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">
+                How can I contact you?
+            </button>
+            <div class="faq-answer">
+                <p>
+                    You can contact me through the contact form or my professional social media profiles.
+                </p>
+            </div>
+
+        </div>
+     </section>
+     <!-- Contact Section -->
+      <section id="contact" class="section light-section">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-description">
+            Have a project or an opportunity? Let's talk.
+        </p>
+        <form id="contactForm">
+            <label for="name">Your Name</label>
+            <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            required
+            >
+            <label for="email">Your Email</label>
+            <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+            >
+            <label for="message">Your Message</label>
+            <textarea
+            id="message"
+            name="message"
+            rows="6"
+            paceholder="write your message"
+            required
+            ></textarea>
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+        </form>
+        <div class="social-links"
+            <a href="https://github.com/" target="_blank">GitHub</a
+            <a href="https://www.linkedin.com/" target="_blank"></a>
+        </div>
+      </section>
+      <!-- Footer -->
+       <footer>
+        <p>
+            &copy; 2026 Wario Gagna. All rights reserved.
+        </p>
+        <p>
+            Designed and developed with HTML, CSS and JavaScript.
+        </p>
+       </footer>
+       <!-- JavaScript File -->
+        <script scr="script.js"></script>
+</body>
+</html>
